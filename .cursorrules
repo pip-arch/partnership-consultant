@@ -1,0 +1,69 @@
+# Partnership Consultant AI Agent - Project Patterns
+
+## Project Organization
+
+- Use a modular, service-oriented architecture with clear separation of concerns
+- Keep all backend Python code in `src/backend` directory
+- Place all frontend React code in `src/frontend` directory
+- Store all documentation in the `docs` directory
+- Use `memory-bank` for project context and documentation
+- Place CI/CD configurations in `.github` directory
+- Store utility scripts in `scripts` directory
+- Keep all tests in the `tests` directory mirroring the source structure
+
+## Coding Standards
+
+### Python
+- Python 3.10+ for all backend code
+- Use virtual environment for all Python development
+- Format with Black, lint with Flake8
+- Use type hints consistently
+- Follow FastAPI project structure patterns
+- Document all functions with docstrings
+- Use Pydantic for data validation and models
+
+### JavaScript/TypeScript
+- Use TypeScript for frontend development
+- Follow React functional component patterns with hooks
+- Implement responsive design with TailwindCSS
+- Use ESLint and Prettier for code formatting
+- Organize components by feature/function
+- Follow atomic design principles for UI components
+- Import from UIverse.io for dynamic elements
+
+## Git Workflow
+- Main branch is protected and requires PR
+- Feature branches named as `feature/feature-name`
+- Bug fix branches named as `fix/bug-name`
+- Commit messages follow conventional commits pattern
+- Squash commits on merge to main
+- Tag major versions with semantic versioning
+
+## Development Process
+- Always update memory bank files when making significant changes
+- Always create/update API documentation when modifying endpoints
+- Always write tests for new features
+- Use Docker for consistent development environments
+- Update roadmap.md as progress is made
+- Keep README.md concise and up-to-date
+
+## Architecture Patterns
+- Use repository pattern for data access
+- Implement factory pattern for service creation
+- Follow dependency injection principles
+- Use strategy pattern for language processing
+- Implement adapter pattern for external integrations
+
+## Integration Guidelines
+- Use webhook system for event-driven communication
+- Implement circuit breaker pattern for external service calls
+- Use API gateway pattern for managing external API connections
+- Follow OAuth2 flow for authentication when possible
+- Store sensitive configuration in environment variables
+
+## Data Handling
+- Apply GDPR principles throughout the application
+- Implement data minimization
+- Use EU region for all data storage
+- Encrypt sensitive data at rest and in transit
+- Implement proper data retention and deletion policies 
